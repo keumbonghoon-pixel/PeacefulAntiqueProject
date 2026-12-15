@@ -6,7 +6,7 @@ import org.springframework.web.bind.annotation.GetMapping;
 @Controller
 public class RouteController {
 
-    @GetMapping("/imageview")
+    @GetMapping({"/", "/imageview"})
     public String imageview(){
         return "imageview"; // imageview.html
     }
