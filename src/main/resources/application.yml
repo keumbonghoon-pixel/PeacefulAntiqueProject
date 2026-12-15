@@ -2,3 +2,13 @@
 upload:
   path: src/main/resources/static/uploads/
 
+server:
+  port: 8081
+
+
+spring:
+  servlet:
+    multipart:
+      enabled: true
+      max-file-size: 100MB
+      max-request-size: 110MB
