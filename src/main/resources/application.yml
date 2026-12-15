@@ -3,7 +3,7 @@ upload:
   path: src/main/resources/static/uploads/
 
 server:
-  port: 8081
+  port: ${PORT:8081}
 
 
 spring:
